@@ -1,0 +1,22 @@
+
+DATA CLEANING & VISUALIZATION — SUMMARY REPORT
+================================================
+Raw Rows            : 41
+Duplicates Removed  : 1
+Outliers Removed    : 4
+Clean Rows          : 36
+
+KEY INSIGHTS
+------------
+Total Revenue       : $15,949.33
+Top-Selling Product : Laptop  ($3,999.96)
+Best Region         : South  ($5,149.84)
+Avg Customer Rating : 4.08 / 5.0
+
+OUTPUTS GENERATED
+-----------------
+outputs/sales_data_cleaned.csv
+outputs/dashboard.png
+outputs/correlation_heatmap.png
+outputs/boxplot_category.png
+outputs/rating_distribution.png
